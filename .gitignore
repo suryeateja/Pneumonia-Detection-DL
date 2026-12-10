@@ -1,0 +1,20 @@
+
+# Dataset
+chest_xray/
+*.zip
+
+# Model files
+*.keras
+*.h5
+*.weights.h5
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+# Google Colab
+drive/
